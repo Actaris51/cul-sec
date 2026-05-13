@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cul-Sec — Le jeu de soirée entre amis</title>
+  <meta name="description" content="Cul-Sec : le jeu de soirée entre amis. 270+ défis bilingues, mini-jeu d'adresse, mode anniversaire. Sur l'App Store.">
+  <meta property="og:title" content="Cul-Sec — Le jeu de soirée entre amis">
+  <meta property="og:description" content="270+ défis bilingues, mini-jeu d'adresse, mode anniversaire.">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --bg: #0B0B1A;
+      --surface: #15162A;
+      --border: #2A2B47;
+      --accent: #FFD23F;
+      --accent-deep: #7C3AED;
+      --text: #FFFFFF;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .hero {
+      background: radial-gradient(ellipse at top, var(--accent-deep) 0%, var(--bg) 60%);
+      padding: 80px 24px 60px;
+      text-align: center;
+    }
+    h1 {
+      font-size: clamp(40px, 8vw, 72px);
+      font-weight: 900;
+      letter-spacing: -2px;
+      margin-bottom: 16px;
+    }
+    .tagline {
+      font-size: clamp(16px, 3vw, 22px);
+      color: var(--muted);
+      max-width: 540px;
+      margin: 0 auto 32px;
+    }
+    .features {
+      max-width: 920px;
+      margin: 60px auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .feature {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .feature-emoji { font-size: 32px; margin-bottom: 8px; }
+    .feature h3 {
+      color: var(--accent);
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    .feature p { color: var(--muted); font-size: 15px; }
+    footer {
+      text-align: center;
+      padding: 60px 24px 40px;
+      color: var(--muted);
+      font-size: 14px;
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Cul-Sec</h1>
+    <p class="tagline">Le jeu de soirée entre amis. Passez-vous le téléphone, suivez les défis, et profitez.</p>
+  </header>
+
+  <section class="features">
+    <div class="feature">
+      <div class="feature-emoji">🎯</div>
+      <h3>270+ défis bilingues</h3>
+      <p>Action ou Vérité, Je n'ai jamais, Le plus susceptible de…, Défis loufoques.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-emoji">🎂</div>
+      <h3>Mode anniversaire</h3>
+      <p>L'invité d'honneur prend le devant de la scène avec un pack de cartes dédié.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-emoji">🎮</div>
+      <h3>Mini-jeu d'adresse</h3>
+      <p>Stack collectif intégré : empile, perds, fais cul-sec.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-emoji">🔒</div>
+      <h3>Aucun compte</h3>
+      <p>Tout reste sur le téléphone. Pas d'inscription, pas de cloud.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Julien Duval · <a href="privacy-policy.html">Politique de confidentialité</a></p>
+  </footer>
+</body>
+</html>
